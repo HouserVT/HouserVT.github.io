@@ -13,7 +13,7 @@
   const byKey = Object.fromEntries(SERIES.map(s => [s.key, s]));
   const byId = Object.fromEntries(PHOTOS.map(p => [p.id, p]));
   const $ = s => document.querySelector(s);
-  const thumb = id => `thumbs/${id}.jpg`;
+  const thumb = id => `${id}.jpg`;
   const full = id => `photos/${id}.jpg`;
 
   document.getElementById("statCount").textContent = PHOTOS.length;
