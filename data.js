@@ -922,16 +922,5 @@ window.PHOTOS = [
 "h": 2160,
 "d": "11.28",
 "m": "50mm · f/8 · 1/500 · ISO 100"
-},
-{
-"id": "p085",
-"t": "Visiting Hours",
-"loc": "Leonida State Penitentiary",
-"s": "self",
-"c": "Self-portrait. A guard took it for me. Paid him in commissary.",
-"w": 2560,
-"h": 1280,
-"d": "11.28",
-"m": "35mm · f/2 · 1/60 · ISO 200"
 }
 ];
