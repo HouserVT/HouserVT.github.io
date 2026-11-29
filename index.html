@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jason Duval — Photographs · Vice City, Leonida</title>
+<meta name="description" content="Jason Duval is a working photographer based in Vice City, Leonida. Streets, skylines, nightlife, and the people in between.">
+<meta property="og:title" content="Jason Duval — Photographs">
+<meta property="og:description" content="Streets, skylines and after-dark work from Vice City and the rest of Leonida.">
+<meta property="og:image" content="https://houservt.github.io/photos/p069.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Vice City 86°F · Humidity 88%</span><span>Now booking December</span><span>Weddings · Real estate · Editorial · “Discreet work”</span><span>Rates on request</span><span>No drones over the Keys, please stop asking</span><span>Prints available — ask about the Bayfront series</span>
+    <span>Vice City 86°F · Humidity 88%</span><span>Now booking December</span><span>Weddings · Real estate · Editorial · “Discreet work”</span><span>Rates on request</span><span>No drones over the Keys, please stop asking</span><span>Prints available — ask about the Bayfront series</span>
+  </div>
+</div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Jason Duval, home">
+    <span class="brand__name">Duval</span>
+    <span class="brand__sub">Photographs · Vice City</span>
+  </a>
+  <nav>
+    <a href="#series">Series</a>
+    <a href="#archive">Archive</a>
+    <a href="#about">About</a>
+    <a href="#book" class="nav__cta">Book</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Featured photographs">
+    <div class="hero__slides" id="heroSlides"></div>
+    <div class="hero__shade"></div>
+    <div class="hero__text">
+      <p class="eyebrow">Jason Duval · Est. Vice City, Leonida</p>
+      <h1>Everybody in this state<br>is running from something.<br><em>I just ask them to hold still.</em></h1>
+    </div>
+    <div class="hero__label" id="heroLabel"></div>
+  </section>
+
+  <section class="statement">
+    <p class="eyebrow">Statement</p>
+    <p class="statement__text">I shoot Leonida the way it actually looks at three in the afternoon and three in the morning: hard sun, wet neon, people mid-sentence. No retouching, no models, nothing staged except the occasional self-timer. If you're in one of these and want it taken down, you know where to find me.</p>
+    <dl class="stats">
+      <div><dt id="statCount">85</dt><dd>frames in the archive</dd></div>
+      <div><dt>8</dt><dd>series</dd></div>
+      <div><dt>1</dt><dd>camera, survived two hurricanes</dd></div>
+    </dl>
+  </section>
+
+  <section class="series" id="series">
+    <div class="section-head">
+      <p class="eyebrow">Series</p>
+      <h2>Bodies of work</h2>
+    </div>
+    <div class="series__grid" id="seriesGrid"></div>
+  </section>
+
+  <section class="archive" id="archive">
+    <div class="section-head">
+      <p class="eyebrow">Archive</p>
+      <h2>Every frame</h2>
+    </div>
+    <div class="filters" id="filters" role="tablist"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="about" id="about">
+    <figure class="about__img">
+      <img src="thumbs/p061.jpg" alt="Jason Duval in a dark suit against a white wall" loading="lazy" width="507" height="900">
+      <figcaption>Self-portrait, rented suit.</figcaption>
+    </figure>
+    <div class="about__text">
+      <p class="eyebrow">About</p>
+      <h2>Jason Duval</h2>
+      <p>Born and raised in the Leonida Keys. Did a few years in the Army, a few more doing things I don't photograph. Picked up a camera because it was the only thing in my life that made people stand still long enough to look at them.</p>
+      <p>These days I work out of Vice City: commercial jobs when the rent is due, street work when it isn't. I like airports at dusk, back rooms at midnight, and anybody who forgets I'm there.</p>
+      <p>Most of the couple shots are me and L. on a self-timer. She'd like it noted that she won the mini golf.</p>
+      <div class="kit">
+        <p class="eyebrow">In the bag</p>
+        <ul>
+          <li>One body, scratched</li>
+          <li>35mm f/1.4 — does 80% of the work</li>
+          <li>135mm — for things I shouldn't get close to</li>
+          <li>A tripod I mostly use for the self-timer</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="clients" aria-label="Clients">
+    <p class="eyebrow">Clients &amp; commissions</p>
+    <ul class="clients__list">
+      <li>Vice City International</li><li>Vice Museum of Art</li><li>Only Raw Records</li><li>flyUS</li><li>Frontier Adventure Golf</li><li>The Baker's Rack</li><li>Rusty Donuts</li><li>Rococo Rich</li>
+    </ul>
+  </section>
+
+  <section class="book" id="book">
+    <div class="section-head">
+      <p class="eyebrow">Booking</p>
+      <h2>Need something shot?</h2>
+      <p class="book__lede">Weddings, real estate, editorial, events. Other work by conversation. I answer everybody eventually.</p>
+    </div>
+    <form class="book__form" id="bookForm" novalidate>
+      <label>Your name<input name="name" type="text" autocomplete="off" required></label>
+      <label>What kind of job
+        <select name="kind">
+          <option>Wedding</option><option>Real estate</option><option>Editorial</option><option>Event</option><option>Headshots</option><option>Something I'd rather discuss in person</option>
+        </select>
+      </label>
+      <label class="full">Tell me about it<textarea name="msg" rows="4" required></textarea></label>
+      <button type="submit">Send to Jason</button>
+      <p class="book__note" id="bookNote" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <div>
+    <span class="brand__name">Duval</span>
+    <p>© Jason Duval Photography. All rights reserved, especially the ones you're thinking about.</p>
+  </div>
+  <p class="ooc">Out of character: these are screenshots from my <em>Grand Theft Auto VI</em> playthrough, taken in photo mode, November 2026. Contains story spoilers.</p>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb__close" id="lbClose" aria-label="Close">×</button>
+  <button class="lb__nav lb__prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <button class="lb__nav lb__next" id="lbNext" aria-label="Next photo">›</button>
+  <figure class="lb__fig">
+    <div class="lb__frame"><img id="lbImg" alt=""></div>
+    <figcaption class="lb__cap">
+      <div>
+        <p class="lb__series" id="lbSeries"></p>
+        <h3 id="lbTitle"></h3>
+        <p class="lb__text" id="lbText"></p>
+      </div>
+      <div class="lb__meta">
+        <p id="lbLoc"></p>
+        <p id="lbMeta"></p>
+        <p id="lbCount"></p>
+      </div>
+    </figcaption>
+  </figure>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
